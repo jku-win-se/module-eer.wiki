@@ -1,1 +1,1 @@
-Welcome to the module-eer wiki!
+Welcome to the ModulEER wiki!
